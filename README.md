@@ -16,8 +16,9 @@ the CapCut window. You review and export.
 - FFmpeg (`ffprobe` on your PATH)
 
 ## Install (Claude Code / Claude Desktop)
-1. Download the latest release and unzip it to a folder you keep, for example
-   `C:\Tools\zako-capcut-mcp`.
+1. [Download the ZIP](https://github.com/Jiakeong/zako-capcut-mcp/archive/refs/heads/main.zip)
+   and unzip it. Rename the `zako-capcut-mcp-main` folder inside to `zako-capcut-mcp`
+   and move it somewhere you keep, for example `C:\Tools\zako-capcut-mcp`.
 2. Add this to your `.mcp.json` (Claude Code: in the folder you open in Claude;
    Claude Desktop: your MCP config), with the path to where you unzipped it:
    ```json
