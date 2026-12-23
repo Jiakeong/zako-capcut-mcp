@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zako-capcut": {
+      "command": "node",
+      "args": ["C:/Tools/zako-capcut-mcp/server/zako-capcut-mcp.mjs"]
+    }
+  }
+}

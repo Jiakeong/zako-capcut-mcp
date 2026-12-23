@@ -1,0 +1,23 @@
+{
+ "config": {
+  "color_space": -1,
+  "hdr_vivid": false,
+  "mixed_track_mode_on": false,
+  "render_index_track_mode_on": false,
+  "use_float_render": false
+ },
+ "create_time": 1798028864751830,
+ "id": "CE6B1B70-241E-4bf8-B6A7-B732E649FF4E",
+ "main_timeline_id": "FD74EECF-1D27-4234-A967-B888C407EA31",
+ "timelines": [
+  {
+   "create_time": 1798028864751830,
+   "id": "FD74EECF-1D27-4234-A967-B888C407EA31",
+   "is_marked_delete": false,
+   "name": "Timeline 01",
+   "update_time": 1798028864751830
+  }
+ ],
+ "update_time": 1798028864751830,
+ "version": 0
+}
