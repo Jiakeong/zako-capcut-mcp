@@ -4,7 +4,7 @@
 
 Let Claude build and edit **CapCut** desktop projects on Windows for you. Claude
 writes CapCut's own project files, and can open, play and look at the result in
-the CapCut window. You review and export.
+the CapCut window. You cut first, then hand over the rest. You review and export.
 
 > **Free for personal use only.** Not for commercial use, and the source code is
 > not shared. See [LICENCE](LICENSE.txt).
@@ -15,12 +15,18 @@ the CapCut window. You review and export.
 - [Node.js](https://nodejs.org) 20 or newer
 - FFmpeg (`ffprobe` on your PATH)
 
-## Install (Claude Code / Claude Desktop)
+## Install
+**Claude Desktop (easiest)**
+1. [Download zako-capcut.mcpb](https://github.com/Jiakeong/zako-capcut-mcp/raw/main/zako-capcut.mcpb) and open it.
+2. Press Install, then restart Claude.
+3. Zako asks on your screen before it opens or clicks in CapCut, and before it uses the microphone.
+   If you do not want to be asked, tick the boxes in the extension's settings. All are off at first.
+
+**Claude Code and other apps**
 1. [Download the ZIP](https://github.com/Jiakeong/zako-capcut-mcp/archive/refs/heads/main.zip)
    and unzip it. Rename the `zako-capcut-mcp-main` folder inside to `zako-capcut-mcp`
    and move it somewhere you keep, for example `C:\Tools\zako-capcut-mcp`.
-2. Add this to your `.mcp.json` (Claude Code: in the folder you open in Claude;
-   Claude Desktop: your MCP config), with the path to where you unzipped it:
+2. Add this to the `.mcp.json` in the folder you open in Claude, with your own path:
    ```json
    {
      "mcpServers": {
@@ -37,27 +43,64 @@ the CapCut window. You review and export.
 1. Close CapCut.
 2. Ask Claude, for example: *"Make a 9:16 CapCut project called Farm Teaser with
    these three clips, this music at 20%, and captions from this SRT."*
-3. Claude can open the project, play it and look at it. You review and export.
-   Close CapCut before asking for more changes.
+3. Claude can open the project, play it and look at it, also while CapCut is
+   minimised. You review and export.
+
+**You cut first, then Zako takes over.** Edit in CapCut by hand as you always do,
+then ask Claude for the rest. CapCut closes and opens again with the changes in
+about 40 seconds, so name several wishes at once. A project you made yourself
+stays as it is: Zako works in a copy.
+
+**Go through the video together.** Say *"Let's go through the video"*. A drop of
+clear glass pops out under your camera:
+1. Play and scroll in CapCut yourself. Stop where something should change and press **Mark**.
+2. Draw a box around it and type what you want. Do this as often as you like.
+3. Press **Start**. Claude makes all the changes by itself.
+
+**The floating Zako button.** Tick *Show the floating Zako button* in the
+extension's settings, or ask Claude to show it. Then you need not open Claude at all:
+- **Press** it when your cut is ready. Mark places, type what should change, press Start.
+- The panel (**right-click > Settings**) is in English or Chinese, as you choose.
+- **Press again** to stop. **Right-click** for the settings, or to put it away. Drag it wherever you like.
+- Every press is answered at once in a small bubble, also when something is missing.
+- It needs [Claude Code](https://claude.com/claude-code) on this computer, signed
+  in once. What you ask for counts towards your own Claude plan.
+
+## Voice (optional, off at first)
+Turn it on in Zako's panel (right-click the button, **Settings**, or ask Claude to
+open Zako's settings) or in the extension's settings in Claude. Only then is a small
+speech model downloaded, about 135 MB, once. It follows Chinese and English mixed in
+one sentence. Needs [Python](https://www.python.org/downloads/) 3.10 or newer.
+
+Then you can say what should change instead of typing it. Speech becomes text on your
+computer and no sound is kept. The words go to the AI app you use, like words you type.
+The microphone is open only while the glass drop says so, and the **X** closes it.
 
 ## Safety
-- Only changes projects it created; everything else is read-only.
+- Only changes projects it created; everything else is read-only. `copy_project`
+  makes a copy that can be edited.
 - Will not write while CapCut is open, or on an untested CapCut version.
 - Backs up a project's files before each change.
-- Asks you on screen before it opens, closes or clicks in CapCut.
+- Asks you on screen before it opens, closes or clicks in CapCut, or listens.
 - Refuses clicks near export, share, delete, buy and account buttons.
-- Makes no network calls and has no export, delete, publish or account tools.
+- Goes online only to download the speech model, once, after you turn voice on. Has no export, delete, publish or account tools.
+- To look like glass, the drop copies the piece of screen behind it while it
+  shows. This is not saved or sent. The drop does not appear in screenshots or recordings.
 
 ## Settings (optional, under `"env"` in `.mcp.json`)
-- `"CAPCUT_GLOW": "off"` — turn off the coloured edge and pointer.
-- `"CAPCUT_ASK": "off"` — stop the on-screen questions (Claude can then open,
-  close and click in CapCut without asking).
+- `"CAPCUT_ALLOW_CLICK"`, `"CAPCUT_ALLOW_OPEN"`, `"CAPCUT_ALLOW_VOICE"`: set to
+  `"true"` to stop the question before clicking, opening and closing, or listening.
+- `"CAPCUT_VOICE": "true"` turns voice on.
+- `"CAPCUT_BUTTON": "true"` shows the floating button from the start.
+- `"CAPCUT_GLOW": "off"` turns off the coloured edge and pointer.
 
 ## Notes
 - CapCut plays media from its original location, so do not move or rename your
   source files after adding them.
 - Transitions, animations, filters and effects are limited to those already used
   in projects on this computer. Some need CapCut Pro to export.
+- Opening a project shows CapCut for about 3 seconds, and it takes the keyboard
+  during that time.
 - Not affiliated with CapCut or ByteDance. CapCut's own terms restrict automated
   scripts; you are responsible for following them.
 
