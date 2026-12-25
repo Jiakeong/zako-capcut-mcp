@@ -9,9 +9,19 @@ the CapCut window. You cut first, then hand over the rest. You review and export
 > **Free for personal use only.** Not for commercial use, and the source code is
 > not shared. See [LICENCE](LICENSE.txt).
 
+> **This is a fresh release (0.18.2) and a full re-test is still running.** Please
+> back up anything important and review what Zako does before you rely on it.
+
+> **Mac is not tested yet.** The parts that build and change CapCut's project files
+> are written for the Mac too, but no one has run them on a real Mac, so treat the
+> Mac build as experimental. The on-screen parts — looking, clicking, the glass
+> panel, the floating button and voice — are **Windows-only**; on a Mac they say so
+> and the file editing still works.
+
 ## What you need
-- Windows 10 or 11
-- CapCut 10.0.0 (desktop)
+- Windows 10 or 11 (the Mac build is experimental and untested — see the note above)
+- CapCut 10.0.0 or newer (desktop). On a version Zako has not met, it checks once with
+  a small test project of its own before it writes.
 - [Node.js](https://nodejs.org) 20 or newer
 - FFmpeg (`ffprobe` on your PATH)
 
@@ -94,6 +104,20 @@ The microphone is open only while the glass drop says so, and the **X** closes i
 - `"CAPCUT_BUTTON": "true"` shows the floating button from the start.
 - `"CAPCUT_GLOW": "off"` turns off the coloured edge and pointer.
 
+## Known limits
+- **Adding from CapCut's own library:** on CapCut 10.1 and newer, Zako cannot drop
+  a library item onto the timeline — CapCut takes that drag only from the real
+  mouse. Zako finds the item, checks its licence and asks **you** to drag it in. It
+  does not add library material by itself.
+- **Long titles on a curve:** some templates bend the title along a curve. CapCut
+  keeps curved words on one line, so a long replacement runs off the picture. When
+  that would happen Zako stops and asks you to shorten it, rather than writing text
+  that overflows.
+- **Another Windows desktop:** working while CapCut sits on a different virtual
+  desktop is built but **not tested yet**; if it misbehaves, bring CapCut to the
+  desktop you are on.
+- **Mac:** the Mac build is **experimental and untested** — see the note at the top.
+
 ## Notes
 - CapCut plays media from its original location, so do not move or rename your
   source files after adding them.
@@ -105,4 +129,4 @@ The microphone is open only while the glass drop says so, and the **X** closes i
   scripts; you are responsible for following them.
 
 ---
-© 2026 Lau Zhia Keong. All rights reserved. Personal, non-commercial use only.
+© 2026 Jiakeong. All rights reserved. Personal, non-commercial use only.

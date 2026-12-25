@@ -1,0 +1,43 @@
+The pictures and the list of styles in this folder come from
+Lemo-Opuscar by Lemomo (LemoLab), https://github.com/lemomo-ai/lemo-opuscar (version 439b98a)
+Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab
+
+Pictures (*.jpg): CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changed: turned from .webp into .jpg. Two styles come from others: Memphis Diorama by EianLu, and Crayon World 3D by 2nd1st, both in Lemo-Opuscar by Lemomo (LemoLab).
+
+Names, groups and descriptions (styles.json, put together from the library's style.json files): MIT License, below.
+
+Some pictures contain material of others, which keeps its own licence (texts at https://github.com/lemomo-ai/lemo-opuscar/tree/439b98a/LICENSES; sources in each style's demo/CREDITS):
+- caption-news: 2026 Lemomo (LemoLab); Altena TV (A-TV); Phonon.b; Martin J. Calabrese; Midsummer Bees; vastateparksstaff (Virginia State Parks). CC-BY-4.0 AND CC-BY-3.0 AND CC-BY-2.0 AND LicenseRef-PublicDomain
+- telestrator: 2026 Lemomo (LemoLab); beIN SPORTS Türkiye; Thomas Rodenbücher. CC-BY-4.0 AND CC-BY-3.0 AND CC-BY-2.0 AND CC0-1.0
+- briefing-board: 2026 Lemomo (LemoLab); BAW – Bundesanstalt für Wasserbau; Russ ("Bear mountain bridge west II"). CC-BY-4.0 AND CC-BY-2.0 AND CC0-1.0 AND LicenseRef-PublicDomain
+- city-symphony: 2026 Lemomo (LemoLab); Scott Herder; David Schwab; Longfellow Films; Joe Cavallini; 350.org; Branded Cities; Steven Kelley; Jason Eppink; Sunny Ripert. CC-BY-4.0 AND CC-BY-3.0 AND CC-BY-2.0 AND LicenseRef-PublicDomain
+- map-explainer: 2026 Lemomo (LemoLab); EOX IT Services GmbH (Sentinel-2 cloudless 2016, https://s2maps.eu); Contains modified Copernicus Sentinel data (2016, 2017); OpenStreetMap contributors (shipping lanes); Mapzen / Tilezen terrain tiles (AWS Open Data). CC-BY-4.0 AND LicenseRef-PublicDomain
+- white-model: 2026 Lemomo (LemoLab); 3DGI and the 3D geoinformation research group, TU Delft (3DBAG). CC-BY-4.0 AND CC0-1.0
+- teardown: 2026 Lemomo (LemoLab); foostan (Corne keyboard, github.com/foostan/crkbd). CC-BY-4.0
+- data-physical: 2026 Lemomo (LemoLab); IRENA (2026), processed by Our World in Data. CC-BY-4.0 AND CC0-1.0
+- flow-field: 2026 Lemomo (LemoLab); China Meteorological Administration (best track), distributed by NOAA NCEI in IBTrACS v04r01. CC-BY-4.0 AND LicenseRef-IBTrACS AND LicenseRef-PublicDomain AND CC0-1.0
+- newsreel, countdown, visual-investigation, archive-lighttable, satellite-briefing, lidar-survey, vintage-collage, dataviz, comic-history, news-package, watercolor: 2026 Lemomo (LemoLab). CC-BY-4.0 AND LicenseRef-PublicDomain
+- kino-montage, double-exposure: 2026 Lemomo (LemoLab). CC-BY-4.0 AND LicenseRef-PublicDomain AND CC0-1.0
+- microscope, pen-plotter, brick-toy, paper-popup, woodcut: 2026 Lemomo (LemoLab). CC-BY-4.0 AND CC0-1.0
+- memphis-diorama: 2026 EianLu; 2026 Lemomo (LemoLab). CC-BY-4.0
+- crayon-world: 2026 2nd1st; 2026 Lemomo (LemoLab). CC-BY-4.0
+
+MIT License
+
+Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.

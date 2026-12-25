@@ -1,6 +1,5 @@
 # A soft, many-coloured light around CapCut's window while Claude is working in it. It breathes slowly, and small points of light float along it.
-# Click-through, never takes focus, stays directly above CapCut (not above other apps), and ends by itself.
-param([string]$Beat = '', [string]$Render = '', [int]$W = 1440, [int]$H = 776, [double]$At = 2, [string]$RenderCursor = '')
+param([string]$Beat = '', [string]$Render = '', [int]$W = 1440, [int]$H = 776, [double]$At = 2, [string]$RenderCursor = '', [string]$Skin = 'amber')
 $ErrorActionPreference = 'Stop'
 Add-Type -ReferencedAssemblies System.Drawing, System.Windows.Forms @'
 using System; using System.Collections.Generic; using System.Diagnostics; using System.Drawing; using System.Drawing.Drawing2D; using System.Drawing.Imaging; using System.IO; using System.Runtime.InteropServices; using System.Windows.Forms;
@@ -33,7 +32,12 @@ public class Glow : Form {
 
   const int Out = 26, In = 80, Fine = 22, N = 2048;
   const double Tau = Math.PI * 2;
-  static readonly double[][] Pal = { new double[]{255,150,64}, new double[]{255,58,92}, new double[]{246,66,190}, new double[]{158,84,255}, new double[]{58,120,255}, new double[]{64,214,255}, new double[]{150,130,255}, new double[]{255,92,130} };
+  static double[][] Pal = { new double[]{255,150,64}, new double[]{255,58,92}, new double[]{246,66,190}, new double[]{158,84,255}, new double[]{58,120,255}, new double[]{64,214,255}, new double[]{150,130,255}, new double[]{255,92,130} };
+  // The other looks have their own colours; amber keeps the many colours it always had.
+  public static void Dress(string skin) {
+    if (skin == "aurora") Pal = new[] { new double[]{138,92,255}, new double[]{200,96,255}, new double[]{255,110,200}, new double[]{255,150,130}, new double[]{190,110,255}, new double[]{96,120,255}, new double[]{64,206,255}, new double[]{120,140,255} };
+    if (skin == "night") Pal = new[] { new double[]{36,226,130}, new double[]{20,184,110}, new double[]{130,255,150}, new double[]{40,240,170}, new double[]{16,160,96}, new double[]{70,250,140}, new double[]{170,255,110}, new double[]{24,200,130} };
+  }
   // The drawing: which pixels are near the edge, how far, and where around the window.
   public class Art {
     public int W, H; public int[] Px; int[] idx; float[] dist; short[] pos; float[] soft; int fine; // the first `fine` are single pixels, the rest 2x2 blocks of soft light
@@ -192,7 +196,7 @@ public class Glow : Form {
   }
 }
 '@
-[Glow]::Dpi()
+[Glow]::Dpi(); [Glow]::Dress($Skin)
 if ($RenderCursor) { [Glow]::SaveCursor($RenderCursor); exit 0 }
 if ($Render) { [Glow]::Save($Render, $W, $H, $At); exit 0 }
 $first = $false; $lock = New-Object Threading.Mutex $true, 'Local\ZakoCapcutGlow', ([ref]$first)

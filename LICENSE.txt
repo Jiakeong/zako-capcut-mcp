@@ -1,71 +1,44 @@
-ZAKO CAPCUT MCP — END USER LICENCE AGREEMENT
+Zako CapCut MCP — Licence
+Copyright (c) 2026 Jiakeong (https://github.com/Jiakeong). All rights reserved.
 
-Copyright (c) 2026 Lau Zhia Keong. All rights reserved.
+This software is distributed only as a compiled, obfuscated build. The source
+code is not published. By downloading, installing or using this software you
+agree to the terms below. If you do not agree, do not install or use it.
 
-------------------------------------------------------------------------
-1. AGREEMENT
-By installing or using Zako CapCut MCP (the "Software"), you agree to this
-Agreement. If you do not agree, do not install or use the Software.
-"Licensor" means Lau Zhia Keong. "You" means the person or organisation
-using the Software.
+1. Permission granted
+   You may install and run this software on computers you own or control, for
+   your own personal, non-commercial use.
 
-2. LICENCE GRANT
-The Software is provided free of charge for personal, non-commercial use
-only. Subject to your compliance with this Agreement, Licensor grants you a
-personal, non-exclusive, non-transferable, non-sublicensable, revocable
-licence to install and run the Software on devices you own or control, for
-your own personal use. No licence key or account is required.
+2. What you may not do
+   You may not, in whole or in part:
+   a. use the software for any commercial purpose, or on behalf of a business,
+      client or employer;
+   b. copy, publish, share, distribute, sublicense, sell, rent, lend or host
+      the software, or make it available to any other person;
+   c. modify, adapt, translate or create derivative works of the software;
+   d. reverse engineer, decompile, disassemble, deobfuscate, or otherwise try
+      to derive the source code, methods or data of the software, except to the
+      limited extent this restriction is prohibited by applicable law;
+   e. remove, obscure or alter any copyright, licence or attribution notice.
 
-3. RESTRICTIONS
-You may NOT:
-  (a) use the Software, in whole or in part, for any commercial purpose, or
-      for the benefit of any business, client or paying customer, or to
-      provide any paid or revenue-generating service;
-  (b) copy, distribute, publish, mirror, re-upload, sell, rent, lease, lend,
-      sub-licence, or host the Software as a service, or otherwise make it
-      available to any third party. You may instead point others to the
-      Software's own official page;
-  (c) modify, adapt, translate, or create derivative works of the Software;
-  (d) reverse engineer, decompile, disassemble, de-obfuscate, or otherwise
-      attempt to derive, reconstruct or access the source code or underlying
-      ideas of the Software, except to the exact extent this cannot lawfully
-      be forbidden;
-  (e) remove, hide or alter any copyright, author or other notice in the
-      Software.
+3. Third-party components
+   The software downloads and runs third-party, open-source speech models at
+   the user's option; those models are covered by their own licences. The
+   bundled style images are by Lemomo and used under CC BY 4.0 (see CREDITS).
+   This licence does not apply to those third-party components.
 
-4. OWNERSHIP
-The Software is licensed, not sold. Licensor keeps all right, title and
-interest in the Software, including all intellectual property rights. You get
-only the rights this Agreement states.
+4. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
 
-5. WHAT THE SOFTWARE DOES, AND YOUR RESPONSIBILITY
-The Software lets an AI assistant build and change CapCut desktop project
-files, and read and click within the CapCut window, on your own computer. You
-are responsible for reviewing the results, for exporting your own work, and
-for following CapCut's own terms of service and all laws that apply to your
-use. CapCut is a product of its own owners; this Software is not affiliated
-with, endorsed by, or connected to CapCut or ByteDance.
+5. No liability
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE. You use the software at your own risk. It edits copies of your
+   CapCut project files; keep your own backups.
 
-6. NO WARRANTY
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL WORK WITH
-ANY PARTICULAR VERSION OF CAPCUT, OR THAT ITS ACTIONS WILL BE CORRECT.
-
-7. LIMITATION OF LIABILITY
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR SHALL NOT BE LIABLE FOR ANY
-INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR ANY LOSS OF
-PROFITS, DATA OR WORK, ARISING OUT OF OR RELATED TO THE SOFTWARE, HOWEVER
-CAUSED. LICENSOR'S TOTAL LIABILITY SHALL NOT EXCEED USD 50.
-
-8. TERMINATION
-This Agreement ends automatically if you breach any term. On termination you
-must stop using the Software and delete all copies. Sections 3, 4, 6, 7 and 9
-survive termination.
-
-9. GENERAL
-This Agreement is governed by the laws of Malaysia. If any part is
-unenforceable, the rest stays in effect. Licensor may set different terms for
-future versions; the terms shipped with a version govern that version.
-
-Contact: Jia Keong (@jiakeong)
+6. Termination
+   This licence ends automatically if you breach any term. On termination you
+   must stop using the software and delete all copies.
