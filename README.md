@@ -9,7 +9,7 @@ the CapCut window. You cut first, then hand over the rest. You review and export
 > **Free for personal use only.** Not for commercial use, and the source code is
 > not shared. See [LICENCE](LICENSE.txt).
 
-> **This is a fresh release (0.18.2) and a full re-test is still running.** Please
+> **This is a fresh release (0.18.3) and a full re-test is still running.** Please
 > back up anything important and review what Zako does before you rely on it.
 
 > **Mac is not tested yet.** The parts that build and change CapCut's project files
@@ -49,6 +49,17 @@ the CapCut window. You cut first, then hand over the rest. You review and export
    ```
 3. Start a new Claude session in that folder and approve the server when asked.
 
+**Codex**
+1. Download and unzip as above.
+2. Add this to `~/.codex/config.toml`, with your own path:
+   ```toml
+   [mcp_servers.zako-capcut]
+   command = "node"
+   args = ["C:/Tools/zako-capcut-mcp/server/zako-capcut-mcp.mjs"]
+   ```
+3. Start Codex. All of Zako's tools work from Codex as well. The on-screen asks
+   (opening, clicking, the microphone) still appear on your own screen.
+
 ## Use
 1. Close CapCut.
 2. Ask Claude, for example: *"Make a 9:16 CapCut project called Farm Teaser with
@@ -65,21 +76,23 @@ stays as it is: Zako works in a copy.
 clear glass pops out under your camera:
 1. Play and scroll in CapCut yourself. Stop where something should change and press **Mark**.
 2. Draw a box around it and type what you want. Do this as often as you like.
-3. Press **Start**. Claude makes all the changes by itself.
+3. Press **Done looking**. Zako shows your list once more to confirm, then you press
+   **Send** and Claude makes all the changes by itself.
 
 **The floating Zako button.** Tick *Show the floating Zako button* in the
 extension's settings, or ask Claude to show it. Then you need not open Claude at all:
-- **Press** it when your cut is ready. Mark places, type what should change, press Start.
-- The panel (**right-click > Settings**) is in English or Chinese, as you choose.
-- **Press again** to stop. **Right-click** for the settings, or to put it away. Drag it wherever you like.
-- Every press is answered at once in a small bubble, also when something is missing.
+- **One press** opens or closes the Zako panel. **Hold** it for the quick choices —
+  mark a place, type, or talk (when voice is on). **Drag** to move it anywhere.
+- **Right-click** for the menu: the settings (English or Chinese), **Stop**, or put
+  the button away. No press ever stops the work or loses a note — Stop is in the menu.
+- What you ask is answered at once in a small bubble, also when something is missing.
 - It needs [Claude Code](https://claude.com/claude-code) on this computer, signed
   in once. What you ask for counts towards your own Claude plan.
 
 ## Voice (optional, off at first)
 Turn it on in Zako's panel (right-click the button, **Settings**, or ask Claude to
 open Zako's settings) or in the extension's settings in Claude. Only then is a small
-speech model downloaded, about 135 MB, once. It follows Chinese and English mixed in
+speech model downloaded, once. It follows Chinese and English mixed in
 one sentence. Needs [Python](https://www.python.org/downloads/) 3.10 or newer.
 
 Then you can say what should change instead of typing it. Speech becomes text on your
