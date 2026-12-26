@@ -118,6 +118,13 @@ The microphone is open only while the glass drop says so, and the **X** closes i
 - `"CAPCUT_GLOW": "off"` turns off the coloured edge and pointer.
 
 ## Known limits
+- **Don't type while Zako is opening or reopening CapCut.** When Zako reopens a
+  project, CapCut can jump to the front and take the keyboard for a few seconds, so
+  keys you are typing may reach CapCut instead — and in CapCut a stray key can act
+  as a shortcut, even open a different project. While Zako is reopening CapCut, stop
+  typing for a moment, and check the right project is open before you let it carry
+  on. A later version will hand the keyboard back to you and refuse to touch a
+  project whose name does not match.
 - **Adding from CapCut's own library:** on CapCut 10.1 and newer, Zako cannot drop
   a library item onto the timeline — CapCut takes that drag only from the real
   mouse. Zako finds the item, checks its licence and asks **you** to drag it in. It
